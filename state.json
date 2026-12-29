@@ -871,6 +871,7 @@
     "514887e05e4f7fa4",
     "516d875edf8fa960",
     "51b7c4ce3eeb1df1",
+    "51c9fdc6037cb361",
     "521c9e3a526a7780",
     "522651580d567963",
     "52568abd9f36db3a",
@@ -1001,6 +1002,7 @@
     "7dbdd41140d9270e",
     "7dc75b8d0fe955e9",
     "7dcb82be56c81588",
+    "7e0e6bd03e0b92c3",
     "7e11fea07d2a3df4",
     "7e17a22853a9ca11",
     "7e22653f12f5b79f",
@@ -1165,6 +1167,7 @@
     "ab937a6af99399db",
     "ab9b73c9c483bad2",
     "aba073b5a75fac3a",
+    "abcd2e92a2ceb82e",
     "ac49c4bb50486e42",
     "ac5e455e523a30b3",
     "acfd87b8df0a2d7a",
@@ -1425,7 +1428,7 @@
     "ff94cdb12a3a6002",
     "ffaa9ccec8dd9ef1"
   ],
-  "pk_seen_fb_day": "2026-12-27",
+  "pk_seen_fb_day": "2026-12-28",
   "pk_seen_zalo": [
     "00a61df8631cb406",
     "00f7da0c1347c319",
@@ -1438,6 +1441,7 @@
     "061384bcc0009a71",
     "0898ae767d91e8c0",
     "0cc2d5be066a9fc7",
+    "0de1ffc076a9c3e0",
     "0ecc8b1e20c66071",
     "11454804fb545439",
     "1267b5aeb796eca8",
@@ -1513,6 +1517,7 @@
     "5674ecdc505c6d61",
     "5762d78fbacda418",
     "576f75546af55b7c",
+    "58821932af2a1315",
     "58f25bd996713f7f",
     "5a2dd12da8384102",
     "5a9aef7ffcf2dc96",
@@ -1642,7 +1647,7 @@
     "fa242db0fcf28d17",
     "fb6f61646b256703"
   ],
-  "pk_seen_zalo_day": "2026-12-27",
+  "pk_seen_zalo_day": "2026-12-28",
   "pk_daily": {
     "2026-09-29": {
       "fb": 0,
@@ -1768,6 +1773,17 @@
       "zalo_all": 9,
       "stat_zalo": 2,
       "total": 16
+    },
+    "2026-12-29": {
+      "fb": 1,
+      "fb_old": 3,
+      "fb_all": 4,
+      "stat_fb": 2,
+      "zalo": 2,
+      "zalo_old": 3,
+      "zalo_all": 5,
+      "stat_zalo": 3,
+      "total": 9
     }
   },
   "weekly-2026-W39": {
@@ -2168,6 +2184,25 @@
         "td_thang": 29621379053.23,
         "sp_ngay": 939322785.04,
         "td_ngay": 248208069.3
+      }
+    }
+  },
+  "daily-2026-29/12": {
+    "hash": "f835fc9e0bc924d24ebf0c3d47421386",
+    "sig": {
+      "khoi": {
+        "viec": "11ccc7dcc0f6",
+        "pancake": "9fdc1e0290b4",
+        "ads2": "50f174ec5e1d",
+        "ads3": "37053083b3c9",
+        "ads4": "0ad7498de359",
+        "ads5": "a022ffc8880e"
+      },
+      "chi": {
+        "sp_thang": 34334206101.89,
+        "td_thang": 24407688768.89,
+        "sp_ngay": 955536843.33,
+        "td_ngay": 979111892.09
       }
     }
   }
