@@ -975,6 +975,7 @@
     "751751fe6eaa2a16",
     "755a1b3e28bd55d5",
     "75c08880412dbba7",
+    "75c27706c2c769b8",
     "766e757183f59cde",
     "7680dba9e080fdc0",
     "76ce7218cd48f986",
@@ -1428,7 +1429,7 @@
     "ff94cdb12a3a6002",
     "ffaa9ccec8dd9ef1"
   ],
-  "pk_seen_fb_day": "2026-12-28",
+  "pk_seen_fb_day": "2026-12-29",
   "pk_seen_zalo": [
     "00a61df8631cb406",
     "00f7da0c1347c319",
@@ -1537,6 +1538,7 @@
     "720bd043cbd23a2b",
     "7436a56128cd98ec",
     "7447349268bd008a",
+    "74509f355ebac408",
     "74833d2a30bb26b7",
     "788605d933c40798",
     "7aaf60bb5e141d68",
@@ -1600,6 +1602,7 @@
     "c5df52abf4d6872e",
     "c6e2be4669968fbe",
     "c70633c37d2299f9",
+    "c8218bafb0d24841",
     "c86d38aed207e7be",
     "cc3dcc715786ed15",
     "cecd7a2e34152911",
@@ -1647,7 +1650,7 @@
     "fa242db0fcf28d17",
     "fb6f61646b256703"
   ],
-  "pk_seen_zalo_day": "2026-12-28",
+  "pk_seen_zalo_day": "2026-12-29",
   "pk_daily": {
     "2026-09-29": {
       "fb": 0,
@@ -1784,6 +1787,17 @@
       "zalo_all": 5,
       "stat_zalo": 3,
       "total": 9
+    },
+    "2026-12-30": {
+      "fb": 1,
+      "fb_old": 2,
+      "fb_all": 3,
+      "stat_fb": 1,
+      "zalo": 1,
+      "zalo_old": 1,
+      "zalo_all": 2,
+      "stat_zalo": 1,
+      "total": 5
     }
   },
   "weekly-2026-W39": {
@@ -2203,6 +2217,25 @@
         "td_thang": 24407688768.89,
         "sp_ngay": 955536843.33,
         "td_ngay": 979111892.09
+      }
+    }
+  },
+  "daily-2026-30/12": {
+    "hash": "12cf766d4f68cd04f0f72b51b3619d83",
+    "sig": {
+      "khoi": {
+        "viec": "11ccc7dcc0f6",
+        "pancake": "cd65b3d46045",
+        "ads2": "50f174ec5e1d",
+        "ads3": "b4cf4bd3b89f",
+        "ads4": "0ad7498de359",
+        "ads5": "a022ffc8880e"
+      },
+      "chi": {
+        "sp_thang": 26611269101.14,
+        "td_thang": 25885824516.51,
+        "sp_ngay": 276958709.06,
+        "td_ngay": 21295857.65
       }
     }
   }
